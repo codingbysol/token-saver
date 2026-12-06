@@ -1,3 +1,8 @@
+---
+name: compression-patterns
+description: Detailed token-saving rules for code edits, stack traces and error logs, and concise explanations or comparisons.
+---
+
 # Domain-Specific Compression Patterns
 
 ## 1. Code Refactoring & Edits
