@@ -1,8 +1,3 @@
----
-name: context-reset-guide
-description: Step-by-step protocol for compressing long conversations into a compact handoff snapshot for a new session.
----
-
 # Context Compression Protocol
 
 When triggered:
